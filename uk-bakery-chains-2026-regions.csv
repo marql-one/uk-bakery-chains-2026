@@ -1,0 +1,13 @@
+region,population_mid_2025,chains_based,chains_2_to_4_shops_based,shops_of_chains_2_to_4_based,chain_shops_fsa_matched,chain_shops_fsa_matched_excl_greggs,chain_shops_per_100k,chain_shops_per_100k_excl_greggs
+North East,2762746,22,18,45,352,138,12.7,5.0
+Scotland,5545500,69,46,119,673,360,12.1,6.5
+London,9122909,125,83,217,1090,851,11.9,9.3
+Wales,3175181,31,25,67,360,155,11.3,4.9
+Yorkshire and the Humber,5672166,44,28,69,579,342,10.2,6.0
+South West,5906997,68,41,115,636,433,10.8,7.3
+North West,7772854,44,28,66,705,398,9.1,5.1
+East of England,6613801,43,28,69,540,315,8.2,4.8
+East Midlands,5085641,23,18,47,385,197,7.6,3.9
+West Midlands,6205854,29,20,55,460,192,7.4,3.1
+South East,9691844,58,40,111,696,425,7.2,4.4
+Northern Ireland,1928446,19,16,46,92,62,4.8,3.2

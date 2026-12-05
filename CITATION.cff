@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "UK bakery chains with two or more shops, December 2026"
+version: "1.0"
+date-released: 2026-12-05
+doi: 10.5281/zenodo.24858288
+url: "https://marql.one/blog/uk-bakery-chains-2026"
+repository-code: "https://github.com/marql-one/uk-bakery-chains-2026"
+license: CC-BY-4.0
+authors:
+  - name: marql
+  - family-names: Tronin
+    given-names: Maksim
+    affiliation: marql
+keywords:
+  - bakery
+  - retail
+  - high street
+  - United Kingdom
+  - food retail
+  - Food Hygiene Rating Scheme
