@@ -89,3 +89,7 @@ marql; Tronin, M. (2026). *UK bakery chains with two or more shops, December 202
 ## Corrections
 
 If a chain is missing or its shop count is wrong, please open an issue in this repository or get in touch through the study page. Corrections will be released as a new version.
+
+## Also from marql
+
+[bakery-skills](https://github.com/marql-one/bakery-skills): free Agent Skills for bakeries. The first one, till-tidy, folds the eat-in, take-out, hot and cold copies of each product on a UK till into one line, giving true sales per product, shop and day.
